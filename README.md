@@ -1,2 +1,2 @@
-# Cli-nica-Dental---Recepcionista-WhatsApp
-Recepcionista atraves de WhatsApp para una clinica dental
+# Clínica Dental---Recepcionista-WhatsApp
+🦷 Automatización de recepción para clínicas dentales con n8n + WhatsApp + IA, diseñada para atender pacientes, responder consultas y gestionar agendamientos automáticamente.
